@@ -3,7 +3,7 @@
 [![Three.js](https://img.shields.io/badge/Three.js-r186-black?style=for-the-badge&logo=three.js)](https://threejs.org/)
 [![WebGL2](https://img.shields.io/badge/WebGL2-Enabled-990000?style=for-the-badge&logo=webgl)](https://www.khronos.org/webgl/)
 [![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-Deployed-F38020?style=for-the-badge&logo=cloudflare)](https://macos-lid-closing-animation.catinice.workers.dev)
-[![License](https://img.shields.io/badge/License-MIT-blue?style=for-the-badge)](LICENSE)
+[![License](https://img.shields.io/badge/License-MITNC--1.0-blue?style=for-the-badge)](LICENSE)
 
 An interactive, high-fidelity 3D MacBook Pro browser studio demonstrating the signature macOS lid closing animation. Experience real-time WebGL rendering, physically accurate lid fold and tilt mechanics, progressive screen blur and darkening as the lid closes, and curated high-resolution Apple wallpapers.
 
@@ -91,4 +91,4 @@ npx wrangler pages deploy . --project-name=macbook-tilt-animation
 
 ## License
 
-Distributed under the [MIT License](LICENSE).
+Original project work covered by the [license scope](LICENSE-SCOPE.md) is licensed under [MIT + NO CLAUDE (MITNC-1.0)](LICENSE), a source-available license. Existing third-party rights and notices are preserved. Earlier MIT-granted rights remain unchanged.
